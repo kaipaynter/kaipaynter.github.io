@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkkaipaynter_github_io=self.webpackChunkkaipaynter_github_io||[]).push([[125],{3331:function(e,t,n){n.r(t);var a=n(6540),l=n(8154),r=n(6325);t.default=()=>a.createElement(a.Fragment,null,a.createElement(l.A,null,a.createElement("title",null,"Kai Paynter | Maintenance"),a.createElement("meta",{httpEquiv:"refresh",content:"0;url=/"}),a.createElement("link",{rel:"canonical",href:"https://kaipaynter.com/"})),a.createElement(r.A,null))}}]);
+//# sourceMappingURL=component---src-pages-404-js-bae5750bd6bd91b22c74.js.map

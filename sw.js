@@ -25,25 +25,7 @@ workbox.core.clientsClaim();
  * requests for URLs in the manifest.
  * See https://goo.gl/S9QRab
  */
-self.__precacheManifest = [
-  {
-    "url": "webpack-runtime-a527a8165f122893492e.js"
-  },
-  {
-    "url": "framework-c4dc913da98938fe2674.js"
-  },
-  {
-    "url": "app-0a51aeea555a13c453b3.js"
-  },
-  {
-    "url": "offline-plugin-app-shell-fallback/index.html",
-    "revision": "893d9f418a7e5641d0ff623b60b96a7e"
-  },
-  {
-    "url": "manifest.webmanifest",
-    "revision": "fe7b6fdcd544fd4dea8b12bf0509fe4a"
-  }
-].concat(self.__precacheManifest || []);
+self.__precacheManifest = [].concat(self.__precacheManifest || []);
 workbox.precaching.precacheAndRoute(self.__precacheManifest, {});
 
 workbox.routing.registerRoute(/(\.js$|\.css$|static\/)/, new workbox.strategies.CacheFirst(), 'GET');
@@ -151,7 +133,7 @@ const navigationRoute = new NavigationRoute(async ({ event }) => {
   // Check for resources + the app bundle
   // The latter may not exist if the SW is updating to a new version
   const resources = await idbKeyval.get(`resources:${pathname}`)
-  if (!resources || !(await caches.match(`/app-0a51aeea555a13c453b3.js`))) {
+  if (!resources || !(await caches.match(`/app-2b6868f8aac947bf4e82.js`))) {
     return await fetch(event.request)
   }
 
