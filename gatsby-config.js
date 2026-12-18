@@ -47,6 +47,7 @@ module.exports = {
         icon: config.manifestIcon, // This path is relative to the root of the site.
       },
     },
+    'gatsby-plugin-react-helmet',
     'gatsby-plugin-image',
     {
       resolve: `gatsby-plugin-sass`,

@@ -1,8 +1,8 @@
-/**
- * Implement Gatsby's Node APIs in this file.
- *
- * See: https://www.gatsbyjs.org/docs/node-apis/
- */
+exports.onCreatePage = ({ page, actions }) => {
+  const isHomePage = page.path === '/'
+  const isNotFoundPage = ['/404', '/404/', '/404.html'].includes(page.path)
 
-
-// You can delete this file if you're not using it
+  if (!isHomePage && !isNotFoundPage) {
+    actions.deletePage(page)
+  }
+}

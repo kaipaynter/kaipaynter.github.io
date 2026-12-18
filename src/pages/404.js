@@ -1,20 +1,16 @@
-import React from 'react';
-
-import Layout from '../components/Layout';
+import React from 'react'
+import Helmet from 'react-helmet'
+import MaintenancePage from '../components/MaintenancePage'
 
 const ErrorPage = () => (
-  <Layout>
-    <div id="main">
-      <div className="inner">
-        <header className="major">
-          <h2>NOT FOUND</h2>
-        </header>
-        <section>
-          <h4>Not a valid URL</h4>
-        </section>
-      </div>
-    </div>
-  </Layout>
-);
+  <>
+    <Helmet>
+      <title>Kai Paynter | Maintenance</title>
+      <meta httpEquiv="refresh" content="0;url=/" />
+      <link rel="canonical" href="https://kaipaynter.com/" />
+    </Helmet>
+    <MaintenancePage />
+  </>
+)
 
-export default ErrorPage;
+export default ErrorPage
